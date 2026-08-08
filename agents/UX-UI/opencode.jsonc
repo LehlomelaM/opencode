@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "penpot": {
+      "type": "remote",
+       "url": "https://design.penpot.app/mcp/stream?userToken=eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIn0.einNH9IHhDVSzRjMm7qVpVo6Dj7lI9nV9Ow-QBHnsfhPg4iidRee-A.RrinAviOV7q0GO8m.Tu6l0cruHQRu-IgyQTMkZ_BCmtWAcoiKnOY_yiydF3IxjXBz491y-DMPbBv0vBhWOoURxcpCCmY1PAcicoInM_4hhdG_4O_UkEAenNsw7H1RRdVsROZ6wCBrbRwtnunOIJptcaROh7YKGTwCyfbylHdE1EOBuTnZ2XP8qUvj4Q2I64bHQwh6ierH5rI4F6gR7Z_SDYe-T1JK.ZHT4wl2tPr3ytyfIzXPtMw",
+      "enabled": true
+    }
+  }
+}
